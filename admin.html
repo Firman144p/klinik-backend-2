@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Admin — Janji Temu</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      body{padding:24px;font-family:Montserrat,system-ui,Arial,Helvetica,sans-serif}
+      .panel{max-width:900px;margin:0 auto}
+      .appt{border:1px solid #ddd;padding:12px;margin-bottom:10px;border-radius:6px;display:flex;justify-content:space-between;align-items:center}
+      .meta{font-size:13px;color:#444}
+      .controls button{margin-left:8px}
+      .status{font-weight:600;padding:6px 10px;border-radius:999px}
+      .status.pending{background:#ffe8a6}
+      .status.accepted{background:#c6f6d5}
+      .status.rejected{background:#ffd6d6}
+      .small{font-size:13px;padding:6px 10px}
+      a.back{display:inline-block;margin-bottom:16px}
+      .header {
+        background-color: #f8f9fa;
+        padding: 10px 0;
+        margin-bottom: 20px;
+      }
+
+      .navbar-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      .navbar-logo {
+        height: 40px;
+      }
+
+      .navbar-menu {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        gap: 15px;
+      }
+
+      .navbar-menu a {
+        text-decoration: none;
+        color: #333;
+        font-weight: 500;
+      }
+
+      .navbar-menu a:hover {
+        text-decoration: underline;
+      }
+
+      .hero {
+        position: relative;
+        overflow: hidden;
+        color: white;
+        text-align: center;
+        padding: 50px 20px;
+        margin-bottom: 20px;
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 2;
+      }
+
+      .hero h1 {
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+      }
+
+      .hero p {
+        font-size: 1.2rem;
+        margin-bottom: 30px;
+      }
+
+      .btn-primary {
+        background-color: #007bff;
+        color: white;
+        padding: 10px 20px;
+        text-decoration: none;
+        border-radius: 5px;
+        font-weight: 500;
+      }
+
+      .btn-primary:hover {
+        background-color: #0056b3;
+      }
+
+      .hero-img {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 100%;
+        height: auto;
+        max-width: 600px;
+        z-index: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <div class="navbar-container">
+        <img src="ChatGPT_Image_Jan_13__2026__01_45_32_PM-removebg-preview.png" alt="Made Senawa Dental Logo" class="navbar-logo">
+        <nav class="navbar-menu">
+          <a href="#">About Us</a>
+          <a href="#">Doctor</a>
+          <a href="#">Services</a>
+          <a href="#">Promo</a>
+          <a href="#">Career</a>
+        </nav>
+      </div>
+    </header>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Gigi rapi, senyum rapi,<br>di Made Senawa Dental</h1>
+        <p>Klinik gigi spesialis yang berkomitmen untuk merawat senyum terbaikmu. Perawatan gigi berkualitas dan pelayanan prima oleh para ahli yang berpengalaman.</p>
+        <a href="#" class="btn-primary">Make Appointment</a>
+      </div>
+      <img src="banner 1.png" alt="Made Senawa Dental" class="hero-img">
+    </section>
+    <div class="panel">
+      <a class="back" href="index.html">← Kembali ke situs</a>
+      <h1>Daftar Permintaan Janji</h1>
+      <p class="muted">Halaman ini menyimpan permintaan secara lokal (localStorage). Untuk produksi, gunakan server/DB atau Google Sheets/Apps Script.</p>
+
+      <div id="list"></div>
+      <p id="empty" style="display:none">Tidak ada permintaan.</p>
+    </div>
+
+    <script src="admin.js"></script>
+  </body>
+</html>

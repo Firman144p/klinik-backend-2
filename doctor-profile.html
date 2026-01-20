@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Dokter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section class="doctor-profile-section">
+    <div class="container">
+      <a href="index.html" class="back-btn">&larr; Kembali ke Beranda</a>
+      <div class="doctor-profile-card">
+        <div class="doctor-photo doctor-photo-placeholder">
+          <!-- SVG Siluet -->
+          <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="40" cy="28" r="18" fill="#e0e7ef"/>
+            <ellipse cx="40" cy="62" rx="24" ry="14" fill="#e0e7ef"/>
+          </svg>
+        </div>
+        <div class="doctor-info">
+          <div class="doctor-name" id="doctorName">Nama Dokter</div>
+          <div class="doctor-profession" id="doctorProfession">Profesi</div>
+          <div class="doctor-desc" id="doctorDesc">Deskripsi dokter akan tampil di sini.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script>
+    // Ambil data dokter dari query string
+    const params = new URLSearchParams(window.location.search);
+    const name = params.get('name');
+    const profession = params.get('profession');
+    const desc = params.get('desc');
+    if(name) document.getElementById('doctorName').textContent = name;
+    if(profession) document.getElementById('doctorProfession').textContent = profession;
+    if(desc) document.getElementById('doctorDesc').textContent = desc;
+  </script>
+</body>
+</html>

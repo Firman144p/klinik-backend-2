@@ -1,0 +1,104 @@
+:root {
+  --about-hero-bg: linear-gradient(120deg, #eaf6fd 0%, #dbeafe 100%);
+  --about-title: #1e3a8a;
+  --about-body: #2d3a5a;
+  --about-sparkle: #b6c6e6;
+  --about-sparkle2: #4f46e5;
+  --about-body-secondary: #7b8ca6;
+}
+
+.about-hero {
+  position: relative;
+  width: 100%;
+  min-height: 60vh;
+  background: var(--about-hero-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4.5rem 0 3.5rem 0;
+  overflow: hidden;
+}
+
+.about-hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.sparkle {
+  position: absolute;
+  font-size: 2.2rem;
+  color: var(--about-sparkle);
+  opacity: 0.45;
+  user-select: none;
+  pointer-events: none;
+  filter: blur(0.5px);
+}
+.sparkle-1 {
+  top: 18%;
+  left: 7%;
+  color: var(--about-sparkle2);
+  font-size: 2.7rem;
+  opacity: 0.32;
+}
+.sparkle-2 {
+  bottom: 16%;
+  right: 10%;
+  font-size: 2.1rem;
+}
+.sparkle-3 {
+  top: 38%;
+  right: 18%;
+  font-size: 1.5rem;
+  opacity: 0.22;
+}
+
+.about-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+  margin: 0 auto;
+  background: rgba(255,255,255,0.92);
+  border-radius: 1.5rem;
+  box-shadow: 0 4px 32px rgba(30,58,138,0.07);
+  padding: 2.5rem 2.2rem 2.2rem 2.2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.about-title {
+  font-family: 'Poppins', 'Inter', Arial, sans-serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--about-title);
+  margin-bottom: 1.5rem;
+  text-align: center;
+  letter-spacing: 0.01em;
+}
+
+.about-body {
+  color: var(--about-body);
+  font-family: 'Poppins', Arial, sans-serif;
+  font-size: 1.13rem;
+  line-height: 1.7;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+@media (max-width: 700px) {
+  .about-hero-content {
+    padding: 1.2rem 0.7rem;
+  }
+  .about-title {
+    font-size: 1.3rem;
+  }
+  .about-body {
+    font-size: 1rem;
+  }
+}
