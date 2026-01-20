@@ -7,12 +7,13 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-// Koneksi ke MySQL
+// Koneksi ke MySQL pakai environment variable Railway
 const db = mysql.createConnection({
-  host: 'localhost',
-  user: 'root',
-  password: 'firmanpratama23',
-  database: 'klinik_gigi',
+  host: process.env.MYSQLHOST,
+  user: process.env.MYSQLUSER,
+  password: process.env.MYSQLPASSWORD,
+  database: process.env.MYSQL_DATABASE,
+  port: process.env.MYSQLPORT
 });
 
 db.connect((err) => {
